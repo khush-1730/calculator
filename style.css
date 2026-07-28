@@ -4,13 +4,34 @@
     box-sizing:border-box;
     font-family:Arial, sans-serif;
 }
+h1{
+
+margin-bottom:20px;
+
+color:white;
+
+}
+#display{
+
+background:#f9f9f9;
+
+color:#222;
+
+font-weight:bold;
+
+
+}
+
+
+
 
 body{
     display:flex;
     justify-content:center;
     align-items:center;
     height:100vh;
-    background:#f4f4f4;
+    background:#eee4e4;
+  
 }
 
 .calculator{
@@ -18,6 +39,7 @@ body{
     padding:20px;
     border-radius:15px;
     width:320px;
+    
 }
 
 #display{
@@ -44,7 +66,27 @@ button{
     border-radius:10px;
     cursor:pointer;
 }
+.clear{
+    background-color: rgb(219, 144, 30);
 
-button:hover{
-    transform:scale(1.05);
 }
+.operator{
+    background-color: rgb(231, 47, 47);
+}
+.equal{
+    background-color: green;
+}
+button{
+    transition: 0.2s ease;
+}
+button:hover{
+
+    transform:scale(1.08);
+
+}
+button:active{
+
+    transform:scale(0.95);
+
+}
+
